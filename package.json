@@ -1,0 +1,21 @@
+{
+  "name": "azxsgxs",
+  "version": "0.0.1",
+  "description": "azxsdfzsx.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "axios": "^0.27.1",
+    "mongoose": "^8.5.2",
+    "eris": "^0.17.1",
+    "socket.io-client": "^4.7.4",
+    "node-fetch": "^2.6.1",
+    "pretty-ms": "*",
+    "random-token": "^0.0.6",
+    "express": "*"
+  },
+  "license": "MIT",
+  "keywords": []
+}
